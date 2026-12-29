@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Watch Together in Hestia</title>
+<meta name="description" content="Someone wants to watch something with you.">
+<meta property="og:title" content="Watch Together in Hestia">
+<meta property="og:description" content="Someone wants to watch something with you.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0 }
+  [hidden] { display: none !important }
+  body {
+    min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+    background: radial-gradient(90% 50% at 50% 0, #2b1d10, transparent) #0b0b0d; color: #fff; text-align: center;
+    font: 17px/1.45 system-ui, -apple-system, Roboto, sans-serif; -webkit-font-smoothing: antialiased;
+  }
+  main { width: 100%; max-width: 360px }
+  svg { width: 64px; display: block; margin: 0 auto 22px }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; text-wrap: balance }
+  p { color: #a3a3a8; margin-top: 10px; text-wrap: balance }
+  button, .get {
+    font: inherit; font-weight: 600; border: 0; cursor: pointer; display: block; width: 100%; padding: 15px 20px; border-radius: 99px;
+    color: #fff; background: #ffffff1f; text-decoration: none; -webkit-tap-highlight-color: transparent;
+  }
+  button:active, .get:active { opacity: .7 }
+  button:focus-visible, a:focus-visible { outline: 3px solid #ffb347; outline-offset: 3px }
+  #join { margin-top: 30px; background: #fff; color: #000 }
+  #container { margin-top: 12px }
+  section { margin-top: 34px; padding: 22px 20px; border-radius: 22px; background: #ffffff12 }
+  section p { font-size: 14px; margin-top: 0 }
+  #code { font: 700 30px/1.3 ui-monospace, Menlo, "Roboto Mono", monospace; margin: 12px 0 14px; user-select: all; -webkit-user-select: all }
+  #copy { width: auto; margin: 0 auto; padding: 10px 22px; font-size: 15px }
+  small { display: block; margin-top: 26px; font-size: 14px; color: #a3a3a8 }
+  small a { color: #fff }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 100 118" aria-hidden="true">
+    <defs>
+      <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff08a"/><stop offset=".45" stop-color="#ffc247"/><stop offset=".78" stop-color="#ff8f3a"/><stop offset="1" stop-color="#f9502b"/></linearGradient>
+      <linearGradient id="i" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fffbd0"/><stop offset="1" stop-color="#ffef6e"/></linearGradient>
+    </defs>
+    <path fill="url(#o)" d="M60 2C53 19 78 34 87 56C99 87 80 115 50 115C24 115 7 97 7 75C7 61 14 52 16 39C24 42 30 48 31 57C45 46 42 20 60 2Z"/>
+    <path fill="url(#i)" d="M55 55C51 67 69 75 69 91C69 102 61 109 50 109C39 109 31 102 31 91C31 77 48 72 55 55Z"/>
+  </svg>
+  <h1 id="title">You’re Invited to Watch Together</h1>
+  <p id="lead">This opens Hestia and takes you to your friends.</p>
+  <button id="join" hidden>Join in Hestia</button>
+  <button id="container" hidden>I Use LiveContainer</button>
+  <section id="byHand" hidden>
+    <p>If nothing opens, go to Hestia, tap the profile button on Home, then Watch Together, and enter this code:</p>
+    <div id="code"></div>
+    <button id="copy">Copy Code</button>
+  </section>
+  <small id="get" hidden></small>
+</main>
+<noscript><p>This page needs JavaScript. You can also enter the code from the message in Hestia, under Watch Together.</p></noscript>
+<script>
+  // The code is only in the part after the "#", which browsers don't send to anyone.
+  const show = (id, shows = true) => { document.getElementById(id).hidden = !shows }
+  const isPhone = /iPhone|iPod|iPad/.test(navigator.userAgent), isAndroid = /Android/.test(navigator.userAgent)
+  let code = null
+
+  function read() {
+    const match = /^#([A-HJKMNP-Z2-9]{4})-?([A-HJKMNP-Z2-9]{4})$/i.exec(location.hash)
+    code = match && (match[1] + '-' + match[2]).toUpperCase()
+    document.getElementById('title').textContent = code ? 'You’re Invited to Watch Together' : 'This Link Has No Code'
+    document.getElementById('lead').textContent = !code ? 'Ask your friend to send the invitation again.'
+      : isPhone || isAndroid ? 'This opens Hestia and takes you to your friends.' : 'Open this link on your phone, or enter the code there.'
+    document.getElementById('code').textContent = code ?? ''
+    show('join', code && (isPhone || isAndroid))
+    show('container', code && isPhone)
+    show('byHand', code)
+  }
+
+  const link = () => 'hestia://join/' + code
+  document.getElementById('join').onclick = () => { location.href = link() }
+  // It runs Hestia inside of itself, so iOS only knows its own links.
+  document.getElementById('container').onclick = () => {
+    location.href = 'livecontainer://livecontainer-launch?bundle-name=com.viduyafranco.hestia.app&open-url=' + encodeURIComponent(btoa(link()))
+  }
+  const copy = document.getElementById('copy')
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(code); copy.textContent = 'Copied' } catch { getSelection().selectAllChildren(document.getElementById('code')) }
+  }
+
+  const get = document.getElementById('get')
+  get.textContent = 'Don’t have Hestia? '
+  if (isAndroid) get.append('Ask your friend for the app.')
+  else {
+    const a = document.createElement('a')
+    a.href = '../'
+    a.textContent = 'Get it for iPhone'
+    get.append(a)
+  }
+  show('get')
+  addEventListener('hashchange', read)
+  read()
+</script>
+</body>
+</html>
