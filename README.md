@@ -1,10 +1,16 @@
 # Hestia
 
-A player for iPhone for your own Plex, Jellyfin or Emby server. It needs iOS 26 or later.
+A player for iPhone and Android for your own Plex, Jellyfin or Emby server. It needs iOS 26 or Android 9, or later.
 
-**[Download the newest version](https://github.com/viduyafranco/hestia-app/releases/latest/download/Hestia.ipa)**
+- **iPhone:** [Download the newest version](https://github.com/viduyafranco/hestia-app/releases/latest/download/Hestia.ipa)
+- **Android:** open [Releases](https://github.com/viduyafranco/hestia-app/releases) and pick the `.apk` file of the newest one that says Android
 
-## Install
+## Install on Android
+1. Download the `.apk` file on your phone and open it.
+2. If Android asks, allow your browser to install apps. Then tap Install.
+3. Open Hestia and sign in.
+
+## Install on iPhone
 Hestia isn't in the App Store, so it needs [SideStore](https://sidestore.io) or [LiveContainer](https://github.com/LiveContainer/LiveContainer).
 
 1. Tap the download link above in Safari on your iPhone.
@@ -14,10 +20,13 @@ Hestia isn't in the App Store, so it needs [SideStore](https://sidestore.io) or 
 With SideStore, refresh the app at least once a week, or it stops opening.
 
 ## Update
-Hestia tells you in its settings when there's a new version. Download it and install it over the old one, the same way as before. Your sign-in, settings and downloads stay.
+Hestia tells you in its settings when there's a new version. Your sign-in, settings and downloads stay.
+
+- **iPhone:** download it and install it over the old one, the same way as before.
+- **Android:** tap Update there. The first time, Android asks you to allow Hestia to install apps.
 
 ## If something goes wrong
-In Hestia, tap the profile button on Home, then Log, then Copy, and send that to whoever gave you the app. Server addresses are masked in it, and your sign-in is never part of it.
+On iPhone, tap the profile button on Home, then Log, then Copy. On Android, open Settings › About and tap Copy Report. Send that to whoever gave you the app. Server addresses are masked in it, and your sign-in is never part of it.
 
 ---
 
