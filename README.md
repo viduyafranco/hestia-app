@@ -2,7 +2,7 @@
 
 A player for iPhone and Android for your own Plex, Jellyfin or Emby server. It needs iOS 26 or Android 9, or later.
 
-- **iPhone:** [Download the newest version](https://github.com/viduyafranco/hestia-app/releases/latest/download/Hestia.ipa)
+- **iPhone:** [Add Hestia to LiveContainer or SideStore](https://viduyafranco.github.io/hestia-app/install/)
 - **Android:** open [Releases](https://github.com/viduyafranco/hestia-app/releases) and pick the `.apk` file of the newest one that says Android
 
 ## Install on Android
@@ -13,8 +13,11 @@ A player for iPhone and Android for your own Plex, Jellyfin or Emby server. It n
 ## Install on iPhone
 Hestia isn't in the App Store, so it needs [SideStore](https://sidestore.io) or [LiveContainer](https://github.com/LiveContainer/LiveContainer).
 
-1. Tap the download link above in Safari on your iPhone.
-2. In SideStore, open My Apps, tap +, and choose `Hestia.ipa`. In LiveContainer, tap + and choose the same file.
+1. Open [this page](https://viduyafranco.github.io/hestia-app/install/) on your iPhone and tap the button for the one you have. Or add this address as a source in it:
+   ```
+   https://raw.githubusercontent.com/viduyafranco/hestia-app/main/apps.json
+   ```
+2. Get Hestia from the source.
 3. Open Hestia and sign in.
 
 With SideStore, refresh the app at least once a week, or it stops opening.
@@ -22,7 +25,7 @@ With SideStore, refresh the app at least once a week, or it stops opening.
 ## Update
 Hestia tells you in its settings when there's a new version. Your sign-in, settings and downloads stay.
 
-- **iPhone:** download it and install it over the old one, the same way as before.
+- **iPhone:** open LiveContainer or SideStore and get it from the source again. It replaces the old version.
 - **Android:** tap Update there. The first time, Android asks you to allow Hestia to install apps.
 
 ## If something goes wrong

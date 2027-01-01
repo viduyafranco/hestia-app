@@ -1,0 +1,29 @@
+{
+  "name": "Hestia",
+  "identifier": "com.viduyafranco.hestia.source",
+  "subtitle": "Your own movies and shows",
+  "description": "A player for your own Plex, Jellyfin or Emby server. Needs iOS 26 or later.\n\nHestia isn't made or approved by Plex, Jellyfin or Emby.",
+  "website": "https://github.com/viduyafranco/hestia-app",
+  "iconURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/main/install/icon.png",
+  "tintColor": "#FF8F3A",
+  "apps": [
+    {
+      "name": "Hestia",
+      "bundleIdentifier": "com.viduyafranco.hestia",
+      "developerName": "Hestia",
+      "subtitle": "Your own movies and shows",
+      "localizedDescription": "A player for your own Plex, Jellyfin or Emby server. Needs iOS 26 or later.\n\nHestia isn't made or approved by Plex, Jellyfin or Emby.",
+      "iconURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/main/install/icon.png",
+      "tintColor": "#FF8F3A",
+      "category": "entertainment",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Hestia connects straight to your server when you are at home, and finds Chromecasts."
+        }
+      },
+      "versions": []
+    }
+  ],
+  "news": []
+}

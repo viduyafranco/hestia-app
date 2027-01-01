@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Hestia for iPhone</title>
+<meta name="description" content="Add Hestia to LiveContainer or SideStore.">
+<meta property="og:title" content="Get Hestia for iPhone">
+<meta property="og:description" content="Add Hestia to LiveContainer or SideStore.">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0 }
+  [hidden] { display: none !important }
+  body {
+    min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: max(32px, env(safe-area-inset-top)) 24px max(32px, env(safe-area-inset-bottom));
+    background: radial-gradient(90% 50% at 50% 0, #2b1d10, transparent) #0b0b0d; color: #fff; text-align: center;
+    font: 17px/1.45 system-ui, -apple-system, Roboto, sans-serif; -webkit-font-smoothing: antialiased;
+  }
+  main { width: 100%; max-width: 360px }
+  svg { width: 64px; display: block; margin: 0 auto 22px }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -.02em; text-wrap: balance }
+  p { color: #a3a3a8; margin-top: 10px; text-wrap: balance }
+  button, .get {
+    font: inherit; font-weight: 600; border: 0; cursor: pointer; display: block; width: 100%; padding: 15px 20px; border-radius: 99px;
+    color: #fff; background: #ffffff1f; text-decoration: none; -webkit-tap-highlight-color: transparent;
+  }
+  button:active, .get:active { opacity: .7 }
+  button:focus-visible, a:focus-visible { outline: 3px solid #ffb347; outline-offset: 3px }
+  a.get { margin-top: 12px }
+  a.main { margin-top: 30px; background: #fff; color: #000 }
+  section { margin-top: 34px; padding: 22px 20px; border-radius: 22px; background: #ffffff12 }
+  section p { font-size: 14px; margin-top: 0 }
+  #code { overflow-wrap: anywhere; font: 500 14px/1.5 ui-monospace, Menlo, "Roboto Mono", monospace; margin: 12px 0 14px; user-select: all; -webkit-user-select: all }
+  #copy { width: auto; margin: 0 auto; padding: 10px 22px; font-size: 15px }
+  small { display: block; margin-top: 26px; font-size: 14px; color: #a3a3a8 }
+  small a { color: #fff }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 100 118" aria-hidden="true">
+    <defs>
+      <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff08a"/><stop offset=".45" stop-color="#ffc247"/><stop offset=".78" stop-color="#ff8f3a"/><stop offset="1" stop-color="#f9502b"/></linearGradient>
+      <linearGradient id="i" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fffbd0"/><stop offset="1" stop-color="#ffef6e"/></linearGradient>
+    </defs>
+    <path fill="url(#o)" d="M60 2C53 19 78 34 87 56C99 87 80 115 50 115C24 115 7 97 7 75C7 61 14 52 16 39C24 42 30 48 31 57C45 46 42 20 60 2Z"/>
+    <path fill="url(#i)" d="M55 55C51 67 69 75 69 91C69 102 61 109 50 109C39 109 31 102 31 91C31 77 48 72 55 55Z"/>
+  </svg>
+  <h1>Get Hestia for iPhone</h1>
+  <p>Add it once, and new versions show up by themselves.</p>
+  <a class="get main" href="livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fviduyafranco%2Fhestia-app%2Fmain%2Fapps.json">Add to LiveContainer</a>
+  <a class="get" href="sidestore://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fviduyafranco%2Fhestia-app%2Fmain%2Fapps.json">Add to SideStore</a>
+  <section>
+    <p>If nothing opens, add this address as a source in either of them:</p>
+    <div id="code">https://raw.githubusercontent.com/viduyafranco/hestia-app/main/apps.json</div>
+    <button id="copy">Copy Address</button>
+  </section>
+  <small>Needs iOS 26 or later. <a href="https://github.com/viduyafranco/hestia-app">More about Hestia</a></small>
+</main>
+<script>
+  const copy = document.getElementById('copy'), address = document.getElementById('code')
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(address.textContent); copy.textContent = 'Copied' } catch { getSelection().selectAllChildren(address) }
+  }
+</script>
+</body>
+</html>
