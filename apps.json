@@ -25,6 +25,17 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "71",
+          "buildNumber": "71",
+          "date": "2027-01-01T08:16:48Z",
+          "localizedDescription": "Resuming starts sooner: the app no longer loads the beginning of a video before it goes to where you stopped, and it gets the video ready while the screen still turns. It keeps ten seconds instead of twenty, for the first three titles in Continue Watching and for pages that you stay on.\n\nSubtitles on the banner make room for the award badge, and come back down when it goes.",
+          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-71.ipa",
+          "size": 21942267,
+          "sha256": "9af9e82f1bde2a4c56d64eff52db353b297a2f0ac62c499e8b869bb96c54e9d8",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "69",
           "buildNumber": "69",
           "date": "2027-01-01T01:09:39Z",
@@ -32,17 +43,6 @@
           "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-69.ipa",
           "size": 21908061,
           "sha256": "494e7865970057b395fc87db24cd9886424ebda66b6bf8e7a2ee0e06603773c3",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "67",
-          "buildNumber": "67",
-          "date": "2027-01-01T00:31:13Z",
-          "localizedDescription": "- Airing Now: a row with the latest episodes of shows that are on at the moment\n- A bell on a show's page, to be notified when a new episode comes out\n- Awards, with all wins and nominations under Information\n- Themes that drift by on each page, and snow, rain, bubbles or embers in fitting pictures\n- Tracking with AniList and Simkl\n- Hand-picked logos and posters\n- Hestia tells you about new versions from this source",
-          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-67.ipa",
-          "size": 21830881,
-          "sha256": "6c7e32617ced0e6871b9dde402b918de91febee9b7e2f68dad96add451c238c3",
           "minOSVersion": "26.0"
         }
       ]
