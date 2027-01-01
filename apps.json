@@ -25,6 +25,17 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "74",
+          "buildNumber": "74",
+          "date": "2027-01-01T23:06:18Z",
+          "localizedDescription": "- Reviews say how many people liked them, and scores are green, yellow or red (votes only come from AniList)\n- Anime: the cast shows the character next to the voice. Hold anyone in the cast to read long names in full\n- Search by genre and tag, such as \"ecchi\" or \"found family\"\n- Pages of movies and shows fade in all at once. The picture and the play button are there right away\n- Posters only offer Mark as Watched or Mark as Unwatched, not both\n- The network row no longer ends during fast swipes, and the color behind a network's logo grows as a circle\n- The light on placeholders moves straight to the right\n- \"More Like This\" no longer shows the title itself",
+          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-74.ipa",
+          "size": 22195698,
+          "sha256": "bda72cdfce2c2afeabd6ac546fbb99fc83103c06c9eeb6e81c91396748f2f326",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "72",
           "buildNumber": "72",
           "date": "2027-01-01T10:44:17Z",
@@ -32,17 +43,6 @@
           "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-72.ipa",
           "size": 22105433,
           "sha256": "45805401fdf1f10b1c16aa847c9eb299b4f47580385bbcfb2d0b2b9e4360c646",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "71",
-          "buildNumber": "71",
-          "date": "2027-01-01T08:16:48Z",
-          "localizedDescription": "Resuming starts sooner: the app no longer loads the beginning of a video before it goes to where you stopped, and it gets the video ready while the screen still turns. It keeps ten seconds instead of twenty, for the first three titles in Continue Watching and for pages that you stay on.\n\nSubtitles on the banner make room for the award badge, and come back down when it goes.",
-          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-71.ipa",
-          "size": 21942267,
-          "sha256": "9af9e82f1bde2a4c56d64eff52db353b297a2f0ac62c499e8b869bb96c54e9d8",
           "minOSVersion": "26.0"
         }
       ]
