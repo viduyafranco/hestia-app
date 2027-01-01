@@ -25,6 +25,17 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "69",
+          "buildNumber": "69",
+          "date": "2027-01-01T01:09:39Z",
+          "localizedDescription": "Faster Resume: the first seconds of what you'll probably watch next stay on this iPhone, so that it starts sooner. Only on Wi-Fi, and it can be turned off in Settings.\n\nFixed: clips on the banner that were black at the top, the black lower part of episode and trailer cards, the shade that came late when swiping the banner, badges on top of logos, descriptions whose last line wasn't covered, and ratings of anime that changed right after opening a page.",
+          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-69.ipa",
+          "size": 21908061,
+          "sha256": "494e7865970057b395fc87db24cd9886424ebda66b6bf8e7a2ee0e06603773c3",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "67",
           "buildNumber": "67",
           "date": "2027-01-01T00:31:13Z",
