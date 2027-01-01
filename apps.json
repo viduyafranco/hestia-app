@@ -25,6 +25,17 @@
       "versions": [
         {
           "version": "1.1",
+          "buildVersion": "72",
+          "buildNumber": "72",
+          "date": "2027-01-01T10:44:17Z",
+          "localizedDescription": "• Pinching the grid now follows your fingers, like in Photos\n• Anime libraries have charts from MyAnimeList and AniList: top of all time, most popular, this season and more\n• Search finds themes, such as \"time travel\"\n• Up to five reviews, each with the icon of where it's from\n• More room around the title on the banner",
+          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-72.ipa",
+          "size": 22105433,
+          "sha256": "45805401fdf1f10b1c16aa847c9eb299b4f47580385bbcfb2d0b2b9e4360c646",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.1",
           "buildVersion": "71",
           "buildNumber": "71",
           "date": "2027-01-01T08:16:48Z",
@@ -32,17 +43,6 @@
           "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-71.ipa",
           "size": 21942267,
           "sha256": "9af9e82f1bde2a4c56d64eff52db353b297a2f0ac62c499e8b869bb96c54e9d8",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.1",
-          "buildVersion": "69",
-          "buildNumber": "69",
-          "date": "2027-01-01T01:09:39Z",
-          "localizedDescription": "Faster Resume: the first seconds of what you'll probably watch next stay on this iPhone, so that it starts sooner. Only on Wi-Fi, and it can be turned off in Settings.\n\nFixed: clips on the banner that were black at the top, the black lower part of episode and trailer cards, the shade that came late when swiping the banner, badges on top of logos, descriptions whose last line wasn't covered, and ratings of anime that changed right after opening a page.",
-          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-69.ipa",
-          "size": 21908061,
-          "sha256": "494e7865970057b395fc87db24cd9886424ebda66b6bf8e7a2ee0e06603773c3",
           "minOSVersion": "26.0"
         }
       ]
