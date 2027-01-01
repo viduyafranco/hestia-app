@@ -22,7 +22,19 @@
           "NSLocalNetworkUsageDescription": "Hestia connects straight to your server when you are at home, and finds Chromecasts."
         }
       },
-      "versions": []
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "67",
+          "buildNumber": "67",
+          "date": "2027-01-01T00:31:13Z",
+          "localizedDescription": "- Airing Now: a row with the latest episodes of shows that are on at the moment\n- A bell on a show's page, to be notified when a new episode comes out\n- Awards, with all wins and nominations under Information\n- Themes that drift by on each page, and snow, rain, bubbles or embers in fitting pictures\n- Tracking with AniList and Simkl\n- Hand-picked logos and posters\n- Hestia tells you about new versions from this source",
+          "downloadURL": "https://raw.githubusercontent.com/viduyafranco/hestia-app/iphone/Hestia-67.ipa",
+          "size": 21830881,
+          "sha256": "6c7e32617ced0e6871b9dde402b918de91febee9b7e2f68dad96add451c238c3",
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ],
   "news": []
